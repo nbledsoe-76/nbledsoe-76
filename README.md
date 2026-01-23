@@ -1,3 +1,4 @@
-## Hi there 👋
+## Hi there, I'm Nathan Bledsoe
+--
 
-Welcome to my GitHub page! My name is Nathan Bledsoe and I am currently a student at Worcester Polytechnic Institute studying Financial Technology and Statistics.
+Welcome to my GitHub page! I have strong interests in financial analysis, risk analysis, data science, machine learning, and AI technologies. Within my profile and in my repositories, there are projects in Python, Oracle SQL, and FlexSim. 
