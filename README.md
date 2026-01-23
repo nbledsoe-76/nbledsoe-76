@@ -1,3 +1,9 @@
 ## Hi there, I'm Nathan Bledsoe
 
 Welcome to my GitHub page! I have strong interests in financial analysis, risk analysis, data science, machine learning, and AI technologies. Within my profile and in my repositories, there are projects in Python, Oracle SQL, and FlexSim. 
+
+### 📂 Featured Projects
+
+* **[Project Name 1](https://github.com/NathanBledsoe/project-url)**: A brief description of your Python financial analysis project.
+* **Facility Layout and Future Capacity Simulation Report of Garrett Pumps, Inc. [(https://github.com/NathanBledsoe/project-url)](https://github.com/nbledsoe-76/Projects---Nathan-Bledsoe/blob/main/Facility%20Layout%20and%20Future%20Capacity%20Simulation%20Report%20of%20Garrett%20Pumps%2C%20Inc..zip)**
+* **[Project Name 3](https://github.com/NathanBledsoe/project-url)**: Description of your FlexSim simulation.
